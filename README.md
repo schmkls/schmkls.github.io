@@ -1,6 +1,6 @@
 # schmkls.github.io
 
-My personal site at https://schmkls.github.io: a collection of ideas I want to build, one Markdown file per idea. Each page has a left menu with Home and every post.
+My personal site at https://schmkls.github.io: a collection of ideas I want to build, one Markdown file per idea. Home lists every post; each post has a left menu with Home and every post.
 
 ## Run locally
 
@@ -43,7 +43,7 @@ The menu and Home pick up the new post by themselves. Posts are ordered alphabet
 | `posts/<slug>.md` | One post. Its first `#` heading is the title in the menu. |
 | `posts/<slug>/` | That post's images. |
 | `index.md` | Home. Lists every post with its tagline, generated. |
-| `_layouts/default.html` | The page around every post: the left menu and the content. |
+| `_layouts/default.html` | The page around Home and every post: the content, plus the left menu on posts. |
 | `style.css` | The look, dark mode from the OS, the phone layout. |
 | `_config.yml` | Markdown renderer and clean post URLs. |
 | `.gitignore` | Keeps local files (macOS `.DS_Store`, a private `todo/` folder, local build output) out of git. |

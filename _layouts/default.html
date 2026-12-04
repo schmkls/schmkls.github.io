@@ -7,8 +7,9 @@
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+{%- unless page.url == "/" %}
 <nav>
-<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+<a href="/">Home</a>
 <ul>
 {%- assign posts = site.pages | where_exp: "p", "p.path contains 'posts/'" %}
 {%- for p in posts %}
@@ -16,6 +17,7 @@
 {%- endfor %}
 </ul>
 </nav>
+{%- endunless %}
 <main>
 {{ content }}
 </main>
