@@ -2,33 +2,25 @@
 
 See who you know — and how they’re connected
 
-## Problem
+## Why it could work
 
-LinkedIn and Instagram show you your connections one at a time. You see mutual friends with a single person, or whoever posted most recently. What you never see is the full picture: how your people relate to each other, which groups overlap, and who sits at the center of it all.
+A cold LinkedIn message gets a 2% reply rate. The chain for a warm introduction may already exist in your network, but you can't see it: LinkedIn and Instagram show your connections one at a time, as mutual friends with a single person or whoever posted most recently. You never see how your people relate to each other, which groups overlap, or who is at the center.
 
-## Solution
+## How it works
 
-Turn your social network into an actual network graph. Every person is a node; every relationship is an edge. The result is a visual map that reveals things your feed never could:
+Your social network is drawn as a graph: every person is a node, every relationship an edge.
 
-- **Clusters** form around groups of people who know each other — your university friends, old coworkers, industry contacts
-- **Edge strength** reflects interaction frequency — people you engage with often have thicker connections
-- **Node size** reflects activity — more active accounts stand out visually
-- **Path tracing** — search “How am I connected to [person]?” and see the exact chain of mutual connections
+- **Clusters** are detected automatically from mutual contacts or interactions (likes, comments), revealing groups such as university friends, old coworkers or industry contacts.
+- **Edge thickness** shows how often people interact.
+- **Node size** shows how active an account is.
+- **Path search** answers "How am I connected to [person]?" with the chain of mutual connections. It works between any two people.
 
-## Features
+## Examples
 
-- Cluster by connectivity (mutual contacts/friends)
-- Cluster by interaction (likes, comments)
-- Connection path search between any two people
+**Sales.** Sara wants to reach the VP of Operations at a company she has never worked with. The graph shows that a former colleague knows someone who used to work there and is still connected to the VP. Sara gets a warm intro instead of sending a cold LinkedIn message.
 
-## Use cases
-
-**New in town, looking to connect**\
-Alex just moved to a new city and wants to build a social life from scratch. He's into volleyball and has friends from volleyball practice from his old city. By visualizing his network, he discovers that two of his friends back home are both connected to a cluster of people in his new city — people who play recreational volleyball together on weekends. Instead of cold messaging strangers, Alex can reach out through a warm introduction chain he never knew existed.
-
-**B2B sales, making the right connection**\
-Sara sells a new category of software and is targeting a dream customer — a company she's never worked with before. She knows the right buyer is probably the VP of Operations, but has no direct line in. By mapping her network, she finds that a former colleague knows someone who used to work at that company, who is still connected to the exact person she needs to reach. Instead of a cold LinkedIn message with a 2% reply rate, Sara gets a warm intro that opens the door.
+**Moving city.** Alex moves to a new city and plays volleyball. The graph shows that two friends from his old city are connected to people in the new city who play recreational volleyball together on weekends. He reaches out through them instead of messaging strangers.
 
 ## Feasibility
 
-Heavily dependent on data access — whether the platforms allow scraping or export, and what their API policies permit.
+It depends heavily on data access: whether the platforms allow scraping or export, and what their API policies permit.
