@@ -2,13 +2,15 @@
 
 The transparent social network
 
-## Why it could work
+## Why it must work
 
-Instagram and TikTok hide their recommendation logic: users do not know why they see what they see, or how they relate to the people around them. Privacy-first alternatives like Mastodon attracted early adopters but never broke through, because transparency alone is not compelling enough.
+Social media has put blinders on us. Like a horse in traffic, you see only what is straight ahead: the next post, picked for you by an algorithm you cannot see. Billions of people scroll this way, each alone in a feed nobody else will ever see.
 
-**The core insight:** what is missing is not better content but a visible sense of where you belong in a network of other people. Seeing and navigating your own social graph is more compelling than a feed.
+We went online to be with other people, and the feed took them out of view. It never tells you why a post reached you, who else is seeing it or how you relate to them. You cannot question what you cannot see, so you keep scrolling.
 
-Network as Network would make the social graph the main interface and show the recommendation algorithm instead of hiding it.
+**Take the blinders off.** Network as Network would put you back among other people. You would see who is around you, which communities you belong to, which ones are next door and the path each post took to reach you. The algorithm would be a map you can explore, in place of a hidden force that steers you.
+
+Transparency alone will not win. Privacy-first alternatives like Mastodon attracted early adopters but never broke through. People stay where they feel they belong, so belonging has to be what you see when you open the app.
 
 ## How it works
 
