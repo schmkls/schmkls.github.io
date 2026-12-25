@@ -2,7 +2,9 @@
 
 Catch ‘em all — nature edition
 
-We are surrounded by hundreds of species of birds, insects, plants and fungi, but we don't enjoy them enough. Pokémon IRL would be a solo game where the goal is to go outside and catch as many species as you can.
+The first time I went birdwatching with my friend Sture, I realized that birdwatching is already a game of catch ‘em all. We are surrounded by hundreds of species of birds, insects, plants and fungi, but we don't enjoy them enough.
+
+Pokémon IRL would be a solo game where the goal is to go outside and catch as many species as you can.
 
 ## How it works
 
