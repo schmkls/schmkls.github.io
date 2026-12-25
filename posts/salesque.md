@@ -2,63 +2,37 @@
 
 Real-time sales call assistant
 
-## The idea
+## Why it could work
 
-Set up the context around what you sell — your sales process, FAQ, product info — and Salesque helps your reps run better calls. During a live call, audio is transcribed in real time and Salesque suggests questions to ask, surfaces answers when the customer asks something, points out which part of the sales process to push on next, and gives visual feedback on how the call is progressing.
+Most sales-call AI tools work after the call. Gong, the category leader, focuses on post-call analytics and deal forecasting. Chorus by ZoomInfo, Avoma, Fireflies, Salesloft Conversations and Outreach Kaia mostly do post-call summaries and CRM auto-fill. Salesque works during the call: it tracks the rep against a sales process the company defines, and finds answers in the company's FAQ when the customer asks a question.
 
-## Who it's for
-
-Sales teams — especially Heads of Revenue Operations and sales enablement leads — who want to onboard new reps faster, keep answers consistent, and get more value out of every call.
+The buyers are Heads of Revenue Operations and sales enablement leads who want to onboard new reps faster and keep answers consistent.
 
 ## How it works
 
+The company enters its sales process, FAQ and product info. During a live call, Salesque shows the rep questions to ask, answers when the customer asks something, which step of the sales process to push on next, and how far the call has come through the process.
+
 - The call is transcribed live.
-- An LLM analyses the transcript against the sales process you've defined and tracks which steps have been covered (e.g. after every X transcribed sentences).
-- For each customer question, the AI runs a semantic search (RAG) across your FAQ and context and suggests answers, with a confidence score.
-- The rep sees, in real time:
-  - Visual feedback on how the sales process is progressing.
-  - Suggested next steps in the process.
-  - Suggested answers each time the customer asks a question.
+- After a set number of transcribed sentences, an LLM checks the transcript against the sales process and marks which steps have been covered.
+- For each customer question, a semantic search (RAG) over the FAQ and context suggests answers, each with a confidence score.
 
-## User story
+## Example
 
-Your company sells a SaaS service that automatically tunes the music volume and vibe in restaurants and venues based on factors like ambient noise, time of day, number of guests, holidays, and customer feedback.
+A company sells a SaaS service that automatically tunes the music volume and vibe in restaurants and venues. Its sales process:
 
-As Head of Revenue Operations, you use Salesque to help new reps get into the sales process faster, give accurate answers when questions come up, and maximise the value of every call.
-
-You set up your sales process as:
-
-1. Identify whether you're talking to someone relevant to purchasing (manager, owner, bar lead). If it's e.g. a new server, ask if you can speak to someone in a more relevant role.
-2. Identify what kind of restaurant it is.
-3. Identify whether controlling music volume is a problem for the customer. Check common drivers:
-   - Need for different vibes and volume at breakfast, lunch, and evening.
+1. Check that you're talking to someone who decides on purchases (manager, owner, bar lead). If not, such as a new server, ask to speak to someone in that role.
+2. Find out what kind of restaurant it is.
+3. Find out whether controlling music volume is a problem. Common drivers:
+   - They need different vibes and volume at breakfast, lunch and evening.
    - Staff don't have the time or knowledge to manage music.
    - They want to maximise the atmosphere.
 4. If relevant, mention a success story from a larger, similar customer.
-5. On interest: offer the customer a trial period.
-6. On interest: send the customer a getting-started guide.
+5. On interest, offer a trial period and send a getting-started guide.
 
-In your FAQ you add answers to common questions, e.g.:
+The FAQ answers questions such as how long the demo period lasts and how to activate it, and what separates the business and pro tiers. The rest of the context is a link to the company's website.
 
-- **Q:** How long does a demo period last?\
-  **A:** A demo period lasts … and can be activated by visiting … or contacting …
-- **Q:** What's the difference between business-tier and pro-tier?\
-  **A:** The difference between business-tier and pro-tier is …
-- **Q:** …\
-  **A:** …
+## Competitors
 
-In the rest of the context you add a link to your website, where more information can be found.
-
-When a rep is on a call using Salesque, the call is transcribed and the rep gets:
-
-- Visual feedback on how the sales process is progressing.
-- Suggested next steps in the sales process.
-- Suggested answers every time the customer asks a question.
-
-## Services solving the same problem
-
-- [Garba.ai](https://garba.ai/)
-- [Clari Copilot (formerly Wingman)](https://www.clari.com/products/copilot/) — The closest match: real-time transcription during sales calls, with live battle cards, objection-handling cues, and monologue alerts surfaced on the rep's screen as keywords come up. Overlaps almost entirely with Salesque's "suggest answers, prompt next step" loop; differs in that the sales process is structured around battle cards rather than an explicit, sequential pipeline tracker.
-- [Gong](https://www.gong.io/) — The category leader for conversation intelligence: every call is recorded, transcribed, and analyzed for deal risk, talk ratios, and trending objections. Solves the same underlying need (extract value from sales calls, onboard reps faster) but is heavier on post-call analytics and deal forecasting than on real-time, in-call assistance.
-
-There is a wide range of sales-call AI tools (Chorus by ZoomInfo, Avoma, Fireflies, Salesloft Conversations, Outreach Kaia) — most are biased toward post-call summaries and CRM auto-fill, so Salesque's edge would be the explicit, user-defined sales-process tracker plus live FAQ retrieval.
+- [Clari Copilot (formerly Wingman)](https://www.clari.com/products/copilot/) is the closest match. It transcribes sales calls in real time and shows battle cards, objection-handling cues and monologue alerts on the rep's screen as keywords come up. That covers Salesque's suggested answers and next-step prompts. The difference: Clari organizes the sales process around battle cards, not a sequential tracker of process steps.
+- [Gong](https://www.gong.io/) records, transcribes and analyzes every call for deal risk, talk ratios and trending objections. It serves the same need, getting value out of sales calls and onboarding reps faster, but its focus is after the call, not during it.
+- [Garba.ai](https://garba.ai/) solves the same problem.
