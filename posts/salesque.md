@@ -4,9 +4,9 @@ Real-time sales call assistant
 
 ## Why it could work
 
-Most sales-call AI tools work after the call. Gong, the category leader, focuses on post-call analytics and deal forecasting. Chorus by ZoomInfo, Avoma, Fireflies, Salesloft Conversations and Outreach Kaia mostly do post-call summaries and CRM auto-fill. Salesque works during the call: it tracks the rep against a sales process the company defines, and finds answers in the company's FAQ when the customer asks a question.
+Most sales-call AI tools work after the call. Gong, the category leader, focuses on post-call analytics and deal forecasting. Chorus by ZoomInfo, Avoma, Fireflies, Salesloft Conversations and Outreach Kaia mostly do post-call summaries and CRM auto-fill. Salesque would work during the call: it would track the rep against a sales process the company defines, and find answers in the company's FAQ when the customer asks a question.
 
-The buyers are Heads of Revenue Operations and sales enablement leads who want to onboard new reps faster and keep answers consistent.
+The buyers would be Heads of Revenue Operations and sales enablement leads who want to onboard new reps faster and keep answers consistent.
 
 ## How it works
 
@@ -18,7 +18,7 @@ The company enters its sales process, FAQ and product info. During a live call, 
 
 ## Example
 
-A company sells a SaaS service that automatically tunes the music volume and vibe in restaurants and venues. Its sales process:
+Imagine a company that sells a SaaS service that automatically tunes the music volume and vibe in restaurants and venues. Its sales process:
 
 1. Check that you're talking to someone who decides on purchases (manager, owner, bar lead). If not, such as a new server, ask to speak to someone in that role.
 2. Find out what kind of restaurant it is.

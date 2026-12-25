@@ -2,7 +2,7 @@
 
 Catch ‘em all — nature edition
 
-We are surrounded by hundreds of species of birds, insects, plants and fungi, but we don't enjoy them enough. Pokémon IRL is a solo game where the goal is to go outside and catch as many species as you can.
+We are surrounded by hundreds of species of birds, insects, plants and fungi, but we don't enjoy them enough. Pokémon IRL would be a solo game where the goal is to go outside and catch as many species as you can.
 
 ## How it works
 
@@ -17,4 +17,4 @@ Catches are not checked. It is a personal game, and checks would add friction to
 
 ## First version
 
-The first version is a curated species list with evolution-based recommendations. Later ideas from Pokémon: legendary species, seasonal events, and types mapped to ecological categories.
+The first version would be a curated species list with evolution-based recommendations. Later ideas from Pokémon: legendary species, seasonal events, and types mapped to ecological categories.

@@ -2,7 +2,7 @@
 
 Music on the map
 
-Spotify has mapped listening data across 1,000+ cities in its [Musical Map of the World](https://carto.com/blog/spotify/), built with Carto. Its "distinctive" playlists weight a song's local popularity against its global popularity. It was a one-off data project. Place Your Music makes it a live map built from its users' Spotify libraries, for travellers and road-trippers.
+Spotify has mapped listening data across 1,000+ cities in its [Musical Map of the World](https://carto.com/blog/spotify/), built with Carto. Its "distinctive" playlists weight a song's local popularity against its global popularity. It was a one-off data project. Place Your Music would make it a live map built from its users' Spotify libraries, for travellers and road-trippers.
 
 ## How it works
 

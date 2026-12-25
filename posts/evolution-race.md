@@ -2,7 +2,7 @@
 
 A multiplayer classroom game where students race through evolution
 
-Evolution is often taught passively. In Evolution Race, students make the choices that shaped real species, and every wrong choice follows real evolutionary history, so losing still teaches something. The goal is a classroom web game that students play during lunch break and teachers pay for.
+Evolution is often taught passively. In Evolution Race, students make the choices that shaped real species, and every wrong choice follows real evolutionary history, so losing still teaches something. The goal is a classroom web game that students would play during lunch break and teachers would pay for.
 
 ## The game
 

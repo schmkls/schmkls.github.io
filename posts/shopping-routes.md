@@ -17,7 +17,7 @@ Add your starting point and how you travel: on foot, by bike, by public transpor
 
 You get a few routes to compare: the cheapest within a time and distance limit, the fastest, and up to two in between if their price or time differs enough. Each shows product prices, travel cost, total time, order of stops and how likely the items are to be in stock.
 
-It starts in one city: Stockholm.
+It would start in one city: Stockholm.
 
 ## Hard problems
 

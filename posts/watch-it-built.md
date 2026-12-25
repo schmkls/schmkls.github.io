@@ -1,6 +1,6 @@
 # Watch It Built
 
-A whitelabel service that lets companies like Epoq show customers videos of other customers assembling the same product.
+A whitelabel service that would let companies like Epoq show customers videos of other customers assembling the same product.
 
 ## Problem
 
@@ -17,7 +17,7 @@ Customers film their own assembly and earn a little money for it. The service th
 
 The next customer who gets stuck finds several videos of the same step, and sees what others got right and wrong.
 
-The videos are on the company's own site, under its own brand. The same service can be sold to any company whose products customers assemble themselves.
+The videos would be on the company's own site, under its own brand. The same service could be sold to any company whose products customers assemble themselves.
 
 ## Why Epoq would pay
 

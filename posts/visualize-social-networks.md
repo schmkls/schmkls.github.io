@@ -17,9 +17,9 @@ Your social network is drawn as a graph: every person is a node, every relations
 
 ## Examples
 
-**Sales.** Sara wants to reach the VP of Operations at a company she has never worked with. The graph shows that a former colleague knows someone who used to work there and is still connected to the VP. Sara gets a warm intro instead of sending a cold LinkedIn message.
+**Sales.** Imagine Sara, who wants to reach the VP of Operations at a company she has never worked with. The graph shows that a former colleague knows someone who used to work there and is still connected to the VP. Sara gets a warm intro instead of sending a cold LinkedIn message.
 
-**Moving city.** Alex moves to a new city and plays volleyball. The graph shows that two friends from his old city are connected to people in the new city who play recreational volleyball together on weekends. He reaches out through them instead of messaging strangers.
+**Moving city.** Imagine Alex, who moves to a new city and plays volleyball. The graph shows that two friends from his old city are connected to people in the new city who play recreational volleyball together on weekends. He reaches out through them instead of messaging strangers.
 
 ## Feasibility
 

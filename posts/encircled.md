@@ -2,7 +2,7 @@
 
 Go outside and circle your friends
 
-In 2015–2016, Pokémon GO got kids outside and playing together. Encircled tries to do that again with the rule of Curve Fever, a game played in classrooms: encircle your opponents. Unlike Pokémon GO, the rule needs no prior knowledge.
+In 2015–2016, Pokémon GO got kids outside and playing together. Encircled would try to do that again with the rule of Curve Fever, a game played in classrooms: encircle your opponents. Unlike Pokémon GO, the rule needs no prior knowledge.
 
 ## The game
 
@@ -16,4 +16,4 @@ The leaderboard ranks players by total *Territory* area, worldwide or within the
 
 ## INTVL
 
-[intvl.com.au](https://www.intvl.com.au/) is a very similar game. Its target group seems to be runners. Encircled's angle is kids: a player in a less populated area should be able to get a good score without covering large distances.
+[intvl.com.au](https://www.intvl.com.au/) is a very similar game. Its target group seems to be runners. Encircled's angle would be kids: a player in a less populated area should be able to get a good score without covering large distances.

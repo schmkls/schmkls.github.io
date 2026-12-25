@@ -12,17 +12,17 @@ There are two leaderboards: a monthly season that resets, and an all-time board 
 
 ## Data
 
-Play counts come from the Last.fm API, which gives public play and listener counts per track for free.
+Play counts would come from the Last.fm API, which gives public play and listener counts per track for free.
 
-Spotify is not used. Its API gives no raw play counts, only a 0–100 popularity score, and access to broader data now needs Extended Quota Mode.
+Spotify would not work. Its API gives no raw play counts, only a 0–100 popularity score, and access to broader data now needs Extended Quota Mode.
 
 ## Players
 
-Music nerds. Last.fm leans towards indie, rock and alternative, which fits them, and its community is the first place to find players.
+Music nerds. Last.fm leans towards indie, rock and alternative, which fits them, and its community would be the first place to find players.
 
 ## Money
 
-- **Artist-sponsored seasons**: an artist or label pays for a one-month game made up only of their songs, for example an album launch where players bet on which tracks get the most plays.
+- **Artist-sponsored seasons**: an artist or label would pay for a one-month game made up only of their songs, for example an album launch where players bet on which tracks get the most plays.
 - **Paid scouting**: a monthly subscription to see what the top players hold.
-- **Private leagues stay free**, since they are how players invite friends.
-- Real money is never paid out as winnings, to stay clear of gambling rules.
+- **Private leagues would stay free**, since they are how players invite friends.
+- Real money would never be paid out as winnings, to stay clear of gambling rules.

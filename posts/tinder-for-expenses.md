@@ -6,9 +6,13 @@ Your expenses appear as cards, one at a time. Swipe right if it was worth it, le
 
 ![An expense card (99 kr, Spotify) being swiped right and stamped 'Worth it'.](tinder-for-expenses/swipe.png)
 
+*Mockup*
+
 Over time, you see how much of your spending you consider worth it.
 
 ![Overview tab with a monthly bar chart of Worth it versus Not worth it expenses, October to February.](tinder-for-expenses/overview.png)
+
+*Mockup*
 
 ## Why it could work
 

@@ -8,7 +8,7 @@ Instagram and TikTok hide their recommendation logic: users do not know why they
 
 **The core insight:** what is missing is not better content but a visible sense of where you belong in a network of other people. Seeing and navigating your own social graph is more compelling than a feed.
 
-Network as Network makes the social graph the main interface and shows the recommendation algorithm instead of hiding it.
+Network as Network would make the social graph the main interface and show the recommendation algorithm instead of hiding it.
 
 ## How it works
 
@@ -25,4 +25,4 @@ Network as Network makes the social graph the main interface and shows the recom
 
 ## Moat
 
-Network effects, as in any social network, with one addition: the denser the graph, the more meaningful the visualization and the stronger the sense of belonging. Users see the product get better with every new user.
+Network effects, as in any social network, with one addition: the denser the graph, the more meaningful the visualization and the stronger the sense of belonging. Users would see the product get better with every new user.

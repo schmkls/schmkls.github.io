@@ -2,7 +2,7 @@
 
 Weighted parameter job matching
 
-Job boards filter by keywords. Some candidates care most about things no job board shows, such as founder background, company vision or team culture, and want each of them weighted into the match. On JobSeeker, candidates define what matters to them and how much, and get jobs ranked by a score against those criteria.
+Job boards filter by keywords. Some candidates care most about things no job board shows, such as founder background, company vision or team culture, and want each of them weighted into the match. On JobSeeker, candidates would define what matters to them and how much, and get jobs ranked by a score against those criteria.
 
 ## How it works
 
@@ -18,7 +18,7 @@ Each job gets a total score and a score per parameter.
 
 ## Example
 
-One candidate's parameters, not platform defaults:
+What one candidate's parameters could look like, not platform defaults:
 
 | Parameter | Match against | Weight |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ One candidate's parameters, not platform defaults:
 | CTO background | Has built and shipped SaaS products before, ideally through at least one full product lifecycle | 6 |
 | Culture signals | Team members show drive and curiosity in public: side projects, writing, talks, humour, a non-corporate tone | 5 |
 
-The same candidate also weighted employment type, company type, company vision, founder role, startup experience in the team, engineering team depth, leadership experience and team diversity.
+The same candidate could also weight employment type, company type, company vision, founder role, startup experience in the team, engineering team depth, leadership experience and team diversity.
 
 ## Competitors
 

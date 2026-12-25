@@ -4,7 +4,7 @@ Know more about the photo before you believe it
 
 ## Why
 
-People believe fake photos and videos and dismiss real ones. Checking takes time, so few people do it. Captured? is a browser extension that finds evidence in seconds, without interrupting your scrolling.
+People believe fake photos and videos and dismiss real ones. Checking takes time, so few people do it. Captured? would be a browser extension that finds evidence in seconds, without interrupting your scrolling.
 
 ## How it works
 
@@ -16,7 +16,7 @@ Each photo and video gets a small label with an estimate: **captured or generate
 
 ## Example
 
-You see a video of extreme snow, said to be from Russia. It has no proof of capture, and the estimate is "unclear". You click and find an article calling it AI-generated, a news outlet reporting it as real, and a similar video from another angle. Each links to its source.
+Say you see a video of extreme snow, said to be from Russia. It has no proof of capture, and the estimate is "unclear". You click and find an article calling it AI-generated, a news outlet reporting it as real, and a similar video from another angle. Each links to its source.
 
 ## Sources
 

@@ -10,7 +10,7 @@ A news item reaches you at the end of a chain: someone reports or films an event
 
 ## What it does
 
-For a single article or post, Referensee shows where its information came from and how other sources tell the same story.
+For a single article or post, Referensee would show where its information came from and how other sources tell the same story.
 
 The main view puts one post or article in focus with its connections as smaller cards around it: its sources above, later posts and articles that use it below, and other coverage of the same story to the side.
 
@@ -22,17 +22,21 @@ The main view puts one post or article in focus with its connections as smaller 
 
 You can paste a link to any post or article, or browse a feed from a source such as NY Times, Al Jazeera, an X profile, or an Instagram profile or hashtag, and open the same view from any item.
 
-It starts as a standalone web app. A browser extension that shows the same view on X and news sites comes later.
+It would start as a standalone web app. A browser extension that shows the same view on X and news sites could come later.
 
 ![Referensee's 'sections' view of a tabloid article: its claims sorted into supports, partial, differs and no source found, each linked to the original source.](referensee/sections.png)
 
+*Mockup*
+
 ![Referensee's 'lines' view: the article at the bottom, with lines labelled supports, partial, differs or no source found tracing each claim up to the sources it came from, and how other outlets tell the story on the right.](referensee/lines.png)
 
-## How it's built
+*Mockup*
 
-A scraping and AI pipeline.
+## How it could be built
 
-**Data.** News first: article text from readability parsers, RSS for feeds, and [GDELT](https://blog.gdeltproject.org/), which is free, global, updated every 15 minutes, and already tracks a story across outlets. The [X API is costly](https://postproxy.dev/blog/x-api-pricing-2026/) (pay-per-use since 2026, no free tier), which is the main reason X, Instagram and Reddit come later.
+With a scraping and AI pipeline.
+
+**Data.** News first: article text from readability parsers, RSS for feeds, and [GDELT](https://blog.gdeltproject.org/), which is free, global, updated every 15 minutes, and already tracks a story across outlets. The [X API is costly](https://postproxy.dev/blog/x-api-pricing-2026/) (pay-per-use since 2026, no free tier), which is the main reason X, Instagram and Reddit would come later.
 
 **Pipeline**, for each article:
 
@@ -43,7 +47,7 @@ A scraping and AI pipeline.
 
 Current LLMs do claim detection, evidence ranking and stance detection together, which keeps the cost down.
 
-**MVP.** Paste a news article URL. Referensee extracts its claims and likely source articles, draws the source tree with labeled links, flags unsupported statements, and shows a few other-coverage links with one-line stance summaries. Later: the full recursive graph of reshares, live social feeds, and X and Instagram.
+**MVP.** You would paste a news article URL. Referensee would extract its claims and likely source articles, draw the source tree with labeled links, flag unsupported statements, and show a few other-coverage links with one-line stance summaries. Later: the full recursive graph of reshares, live social feeds, and X and Instagram.
 
 ## Competitors
 
@@ -53,4 +57,4 @@ Current LLMs do claim detection, evidence ranking and stance detection together,
 - uses a fixed left–right axis that is US-centric and conflates political balance with truth;
 - shows nothing about how information traveled.
 
-Research tools already trace provenance (NewsDeps, [Hoaxy](https://news.iu.edu/stories/features/expose-the-truth/index.html), GDELT), but none is a consumer product. Referensee combines provenance and contrasting perspectives, per article, without a fixed political axis.
+Research tools already trace provenance (NewsDeps, [Hoaxy](https://news.iu.edu/stories/features/expose-the-truth/index.html), GDELT), but none is a consumer product. Referensee would combine provenance and contrasting perspectives, per article, without a fixed political axis.

@@ -10,12 +10,16 @@ Social platforms reward volume over signal, so a few high-volume posters dominat
 
 ## Solution
 
-A social platform where every user gets a weekly budget of one of each character, including emojis: one *a*, one *b*, one 🚀, and so on. You can only post with the characters you have left, which caps how much anyone can post and keeps posts short and abbreviated.
+A social platform where every user would get a weekly budget of one of each character, including emojis: one *a*, one *b*, one 🚀, and so on. You can only post with the characters you have left, which caps how much anyone can post and keeps posts short and abbreviated.
 
 There are no likes or upvotes. Instead, you give your characters to posts you value, which gives their authors more voice. Each post shows the characters it received.
 
 ![WeeklyChars feed: short, abbreviated posts, each with the characters it received from other users.](weekly-chars/feed.png)
 
+*Mockup*
+
 Profiles show how many of each character the user has left.
 
 ![A profile showing the user's character inventory (how many of each letter, digit, symbol and emoji is left) above their posts.](weekly-chars/profile.png)
+
+*Mockup*
