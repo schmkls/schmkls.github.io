@@ -2,28 +2,18 @@
 
 Spotify Blend for movies
 
-## Inspiration
+On my sports high school campus we had a lot of movie nights, and picking the movie was always hard: *“No I've already seen that one”*, *“I can't watch too scary movies”*, *“Trust me, City of God is the best”*, *“No foreign languages please”*. What we often did: everyone recommended 3 movies, then we voted. Find to Watch runs that vote for friends or a couple, and adds movies that match everyone's taste.
 
-Living on a sports high school campus, we had a lot of movie nights. But finding the movie to watch was always a pain — *“No I've already seen that one”*, *“I can't watch too scary movies”*, *“Trust me, City of God is the best”*, *“No foreign languages please”*... A solution that often came was everyone got to recommend 3 movies and then we had a vote.
-
-## Problem
-
-Finding a movie to watch with friends or a partner is harder than it should be. You end up asking ChatGPT, but it doesn't get the vibe, gives generic suggestions, and recommends things on streaming services you don't have. When you finally pick something and it turns out to be bad, whoever championed it the hardest gets the blame.
-
-All the data needed to make a great group recommendation already exists on IMDB — we just need to use it.
+Today people ask ChatGPT, which misses what the group feels like, gives generic suggestions and recommends movies on streaming services they don't have. When a pick turns out bad, whoever pushed for it hardest gets the blame.
 
 ## How it works
 
-**1. Create a session** and invite friends via link or code.
-
-**2. Taste profiling** — each person picks a set of movies they like and feel like watching tonight. These are used to build an individual taste profile. Optionally, connect your IMDB ratings instead.
-
-**3. Nominations** — each person also nominates a few movies they want to put directly into the vote pool.
-
-**4. Recommendations** — the system finds movies that match the group's combined taste profiles and merges them with all nominations into a single vote pool.
-
-**5. Vote** — everyone votes anonymously. Results are shown as a ranked list, with each movie labeled by which streaming services it's available on.
+1. **Session:** one person creates it and invites friends by link or code.
+2. **Taste profile:** each person picks movies they like and feel like watching tonight, or connects their IMDB ratings instead.
+3. **Nominations:** each person puts a few movies straight into the vote pool.
+4. **Recommendations:** the system adds movies that match the group's combined taste profiles to the pool.
+5. **Vote:** everyone votes anonymously. The result is a ranked list that shows which streaming services have each movie.
 
 ## Feasibility
 
-A recommendation engine can be built on IMDB ratings using collaborative filtering: *“People who rate this movie highly (relative to their other ratings) also tend to rate these movies highly.”* Streaming availability can be sourced via an API like JustWatch.
+The data for group recommendations already exists on IMDB. A recommendation engine can use collaborative filtering on IMDB ratings: *“People who rate this movie highly (relative to their other ratings) also tend to rate these movies highly.”* Streaming availability can come from an API like JustWatch.
