@@ -4,16 +4,14 @@ Know more about the photo before you believe it
 
 ## Why
 
-It is getting harder to tell if a photo or video online shows the real world. People believe fakes and dismiss real photos. If nobody can tell reporting from propaganda, journalism becomes useless.
-
-Checking takes time, so few people do it. Captured? is a browser extension that finds evidence in seconds, without interrupting your scrolling.
+People believe fake photos and videos and dismiss real ones. Checking takes time, so few people do it. Captured? is a browser extension that finds evidence in seconds, without interrupting your scrolling.
 
 ## How it works
 
-Each photo and video gets a small label with an estimate: **captured or generated**. Click it to see more.
+Each photo and video gets a small label with an estimate: **captured or generated**. Click it to see:
 
 - **Proof of capture**: shown only when a camera's digital signature proves it took the photo. Most photos have none, which does not make them fake.
-- **Estimate**: always shown, even when the answer is "unclear". It is a guess, not proof.
+- **Estimate**: always shown, even when the answer is "unclear".
 - **Sources**: pages with the same or a similar photo or video, on a scale from "says it's fake" to "says it's real".
 
 ## Example
@@ -24,7 +22,7 @@ You see a video of extreme snow, said to be from Russia. It has no proof of capt
 
 A source can be any page online: news, fact checks, posts, comments. The closest matches come first, and both "fake" and "real" views appear near the top. Between similar matches, the order depends on how many websites link to the source, or on likes for posts and comments.
 
-Captured? does not say which sources to trust. You decide.
+Captured? does not say which sources to trust.
 
 It answers one question: captured or generated? [Referensee](/referensee) shows how others frame a story.
 
