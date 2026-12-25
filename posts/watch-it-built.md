@@ -4,7 +4,7 @@ A whitelabel service that lets companies like Epoq show customers videos of othe
 
 ## Problem
 
-My partner and I assembled an Epoq kitchen. Several times we got stuck on a part because we couldn't tell what the instructions showed. A video of someone doing that step would have helped.
+My partner and I assembled an Epoq kitchen. Several times we got stuck on a part because we couldn't tell what the instructions showed.
 
 Modular products like Epoq kitchens come in too many combinations for the company to film a video of each.
 
@@ -12,7 +12,7 @@ Modular products like Epoq kitchens come in too many combinations for the compan
 
 Customers film their own assembly and earn a little money for it. The service then:
 
-- **Cuts**: keeps only the assembly, and removes everything else before the video is shared.
+- **Cuts**: keeps only the assembly before the video is shared.
 - **Makes searchable**: links each clip to the part it shows, or to the step in the instructions.
 
 The next customer who gets stuck finds several videos of the same step, and sees what others got right and wrong.
