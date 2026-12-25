@@ -2,9 +2,7 @@
 
 Guess who took the photo, where, and when
 
-## The game
-
-Friends join a lobby and upload photos from their camera rolls. Then the game starts.
+Friends join a lobby and upload photos from their camera rolls.
 
 Each round shows one photo. You guess three things:
 
