@@ -6,7 +6,7 @@ Trade songs like stocks, priced by plays
 
 Every player starts with the same amount of fake money and buys shares in songs. A song's price follows how much its plays grow relative to where they were, not the raw count. A song going from 1,000 to 10,000 plays beats a hit going from 1 billion to 1.1 billion.
 
-An index tracks the average growth of all songs in the game, so overall growth in listening is built in. The goal is to beat the index: your score is how far you outperform it.
+An index tracks the average growth of all songs in the game. Your score is how far you beat it, so a rise in listening overall does not count.
 
 There are two leaderboards: a monthly season that resets, and an all-time board that never does.
 
