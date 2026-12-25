@@ -2,72 +2,55 @@
 
 See where your news comes from — and how others see it
 
-> “Knowledge will forever govern ignorance.”\
-> — [James Madison](https://founders.archives.gov/documents/Madison/04-02-02-0480)
+## Why it could work
 
-## Problem
+Social media and video platforms are now the world's biggest news source: 54%, ahead of TV and news sites. Among 18–24s, 52% say social platforms and AI chatbots are their main route to news. Trust in news is at its lowest since tracking began ([Reuters Institute, 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)).
 
-Every piece of news reaches you at the end of a chain: something happens, someone reports or films it, others pick that up, quote it, and reframe it — until one version lands in your feed. Posts and articles often point to their sources, but actually following the chain — checking what each source really says, how the information was originally gathered, and what got added or twisted along the way — is far too tiresome to do by hand.
+A news item reaches you at the end of a chain: someone reports or films an event, others quote and reframe it, and one version lands in your feed. Posts and articles often point to their sources, but checking what each source says, how the information was first gathered, and what was added or changed along the way takes too long to do by hand. AI makes it cheap to fill feeds with content that shapes opinion, and unlike a journalist, it does not cite its sources.
 
-- **Low trust** — [trust in news sits at a record low](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary); people genuinely don't know what to believe.
-- **Crude bias labels** — the tools that exist rate whole publications on a fixed left–right axis, which says little about the specific article in front of you.
-- **More AI-generated content** — a growing share of online content is produced by AI agents, whether with intent to mislead or simply as a by-product of pursuing some other goal. Either way, it has become cheap to flood feeds with content that shapes perspectives — or outright propaganda. And unlike a journalist, AI carries no responsibility to cite its sources: it produces confident claims with no trail back to where they came from. As that kind of content compounds, tracing what is true — and knowing who to trust — only gets harder. That is not sustainable. This was written by AI btw.
+## What it does
 
-## Solution
+For a single article or post, Referensee shows where its information came from and how other sources tell the same story.
 
-Referensee shows you two things no consumer product does well today: **where information came from**, and **how its framing differs across sources** — at the level of the individual article or post, not the publication.
+The main view puts one post or article in focus with its connections as smaller cards around it: its sources above, later posts and articles that use it below, and other coverage of the same story to the side.
 
-The main view puts one post or article in focus, with its connections laid out around it as smaller cards: **upward**, the sources it draws on; **downward**, the posts and articles that later used it as a source or reference it; **horizontally**, contrasting perspectives on the same story.
+- **Sources:** traced recursively, each a card with title, date and author. Each link to a source is labeled with the claim it backs and what the source says about that claim, so a citation that only partly supports a statement, or says something else, shows up.
+- **Unsupported claims:** statements in the piece that no cited source backs.
+- **Later use:** posts and articles that cite, quote or reshare the piece with their own framing.
+- **Other coverage:** other versions of the story, each with a one-line summary of what it reports differently, grouped by what they claim rather than by a left–right label.
+- **Claim filters:** the contested points of a story become checkboxes. Checking one re-sorts the coverage by stance on that claim. Examples: "Argues Roony Bardghji should have been selected for the national team", "Was less critical of Miljödata's handling of the leak".
 
-**1. Provenance — where it came from and how it spread (the lead feature).**
+You can paste a link to any post or article, or browse a feed from a source such as NY Times, Al Jazeera, an X profile, or an Instagram profile or hashtag, and open the same view from any item.
 
-- **Upward:** the sources the piece draws on, traced recursively — each a card (title, date, author).
-- **Annotated links:** every connection to a source is labeled with which claim in the piece it backs — and with what the source *actually says* about that claim. A citation that only partially supports its statement, or says something different altogether, is visible at a glance.
-- **Alongside:** which specific facts or statements in the piece are *not* backed by any cited source.
-- **Downward:** who picked it up afterward — later posts and articles that cite it, quote it, or reshare it with their own spin.
-
-**2. Contrasting perspectives — how the same story is told elsewhere.** Referensee surfaces alternative coverage with a one-line summary of what each reports differently. There is **no fixed left–right axis** — perspectives are grouped by what they actually claim, not by a pre-assigned political label.
-
-**Claim filters.** Referensee identifies the contested points in a story and turns them into toggle filters, so you can pivot the whole view by a single claim and instantly see who takes which stance — for example:
-
-- "Argues Roony Bardghji should have been selected for the national team"
-- "Was less critical of Miljödata's handling of the leak"
-
-Check a box and the coverage re-sorts around that stance.
-
-**Two ways in.** Paste a link to any post or article to put it in focus on demand — or browse a scrollable feed from a popular source (NY Times, Al Jazeera, an X profile, an Instagram profile or hashtag), with the same provenance-and-contrast view one tap away from anything in the feed.
-
-> **Delivery.** Referensee starts as a standalone web app. A browser extension that overlays the same visualization directly onto X and news sites is a natural later expansion.
+It starts as a standalone web app. A browser extension that shows the same view on X and news sites comes later.
 
 ![Referensee's 'sections' view of a tabloid article: its claims sorted into supports, partial, differs and no source found, each linked to the original source.](referensee/sections.png)
 
 ![Referensee's 'lines' view: the article at the bottom, with lines labelled supports, partial, differs or no source found tracing each claim up to the sources it came from, and how other outlets tell the story on the right.](referensee/lines.png)
 
-## Feasibility
+## How it's built
 
-The core is a scraping + AI pipeline.
+A scraping and AI pipeline.
 
-**Data.** News is the most tractable starting point: article text via readability parsers, plus aggregation backbones like [GDELT](https://blog.gdeltproject.org/) — free, global, updated every 15 minutes, and already tracking a story's trajectory across outlets — and RSS for feeds. Social is harder: the [X API is now costly](https://postproxy.dev/blog/x-api-pricing-2026/) (pay-per-use since 2026, no free tier), so X, Instagram, and Reddit come later. That cost is the main reason to start news-first.
+**Data.** News first: article text from readability parsers, RSS for feeds, and [GDELT](https://blog.gdeltproject.org/), which is free, global, updated every 15 minutes, and already tracks a story across outlets. The [X API is costly](https://postproxy.dev/blog/x-api-pricing-2026/) (pay-per-use since 2026, no free tier), which is the main reason X, Instagram and Reddit come later.
 
-**AI pipeline.** For each article:
+**Pipeline**, for each article:
 
-1. **Claim extraction** — isolate atomic, verifiable statements (this is what surfaces "what has no source").
-2. **Provenance linking** — because news articles rarely include explicit citations, each claim's likely origin is *inferred* via embedding similarity and near-duplicate detection over earlier articles, ordered in time. This is exactly what the academic [NewsDeps](https://arxiv.org/pdf/1909.10266) prototype does.
-3. **Stance detection** — classify how other coverage treats each claim (supports / refutes / differs); this powers both contrasting perspectives, the claim filters, and the annotations on source links.
-4. **Clustering & summarization** — group articles on the same event and generate the short "what's reported differently" blurbs.
+1. **Claim extraction:** isolate atomic, verifiable statements. This finds the claims with no source.
+2. **Provenance linking:** news articles rarely cite explicitly, so each claim's likely origin is inferred with embedding similarity and near-duplicate detection over earlier articles, ordered in time. The academic [NewsDeps](https://arxiv.org/pdf/1909.10266) prototype does this.
+3. **Stance detection:** classify how other coverage treats each claim (supports, refutes, differs). This feeds the other coverage, the claim filters and the labels on source links.
+4. **Clustering and summarization:** group articles on the same event and write the one-line summaries of what each reports differently.
 
-Modern LLMs already do claim detection, evidence ranking, and stance jointly, which keeps this affordable.
+Current LLMs do claim detection, evidence ranking and stance detection together, which keeps the cost down.
 
-**MVP.** Paste a news-article URL → extract its claims and likely source articles → render the upward source tree with annotated links, flag unsupported statements, and show a few contrasting-coverage links with one-line stance summaries. Deferred: the full recursive downward reshare graph, live social feeds, and X/Instagram integration.
+**MVP.** Paste a news article URL. Referensee extracts its claims and likely source articles, draws the source tree with labeled links, flags unsupported statements, and shows a few other-coverage links with one-line stance summaries. Later: the full recursive graph of reshares, live social feeds, and X and Instagram.
 
-## Timing/market
+## Competitors
 
-**The way people get news just shifted.** For the first time, [social media and video platforms are the world's single biggest news source — 54%, ahead of both TV and news sites](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary) (Reuters Institute, 2026). Among 18–24s, 52% say social platforms and AI chatbots are their main route to news. At the same time, trust in news is at its lowest since tracking began. More sources, less trust — exactly the conditions where provenance and cross-checking matter.
+[Ground News](https://ground.news/about) is the closest product. It aggregates 50,000+ sources and tags each story with a left/center/right split. But it:
 
-**The closest product is [Ground News](https://ground.news/about) — and where it stops is our opening.** Ground News aggregates 50,000+ sources and tags each story with a left/center/right split. But it:
+- rates bias per publication, not per article: a careful story in a partisan outlet gets the outlet's label ([CJR](https://www.cjr.org/analysis/the-business-of-balance-ground-news.php));
+- uses a fixed left–right axis that is US-centric and conflates political balance with truth;
+- shows nothing about how information traveled.
 
-- rates bias at the **publication level, not the article level** — a careful story in a partisan outlet still inherits the outlet's label ([CJR](https://www.cjr.org/analysis/the-business-of-balance-ground-news.php));
-- leans on a **fixed left–right axis** that is US-centric and conflates political balance with truth;
-- shows **nothing about how information actually traveled** — no provenance.
-
-Referensee's wedge is the combination nobody offers: **provenance + contrasting perspectives, rated per article, with no fixed political axis.** The provenance piece is already proven feasible by research tools — [NewsDeps](https://arxiv.org/pdf/1909.10266), [Hoaxy](https://news.iu.edu/stories/features/expose-the-truth/index.html), [GDELT](https://blog.gdeltproject.org/) — none of which is a consumer product. The space is open.
+Research tools already trace provenance (NewsDeps, [Hoaxy](https://news.iu.edu/stories/features/expose-the-truth/index.html), GDELT), but none is a consumer product. Referensee combines provenance and contrasting perspectives, per article, without a fixed political axis.
