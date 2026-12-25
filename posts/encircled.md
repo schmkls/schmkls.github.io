@@ -2,24 +2,18 @@
 
 Go outside and circle your friends
 
-## Inspiration
-
-**Pokémon GO** deserves credit for making 2015–2016 so fun. Suddenly kids were outside playing, interacting, and going on adventures. What if a game could bring that back?
-
-**Curve Fever** cured plenty of classroom boredom. The game is simple yet compelling — the winning move: encircle your opponents. I love it because the rules require no prior knowledge, unlike Pokémon GO.
-
-As a kid my friends played **Geocaching**, which led us into the woods on real adventures.
+In 2015–2016, Pokémon GO got kids outside and playing together. Encircled tries to do that again with the rule of Curve Fever, a game played in classrooms: encircle your opponents. Unlike Pokémon GO, the rule needs no prior knowledge.
 
 ## The game
 
-Capture area by walking and tracing an enclosed shape. When your path returns to its starting point, you can close the loop. The starting point becomes a *Home*, and the enclosed area becomes its *Territory*.
+Walk a closed loop to capture the area inside it. The loop's starting point becomes a *Home*, and the enclosed area becomes its *Territory*.
 
-You can have multiple *Homes*, each with its own *Territory*. If someone encircles your *Home*, you lose it along with its *Territory*.
+You can have several *Homes*, each with its own *Territory*. If someone encircles your *Home*, you lose it and its *Territory*.
 
-You earn XP every time you capture someone else's *Home*. XP can be spent to protect a *Home*, forcing any would-be capturer to enclose a minimum area in order to claim it.
+Capturing someone else's *Home* earns XP. You can spend XP to protect a *Home*: anyone who wants to capture it must then enclose at least a minimum area.
 
-The leaderboard ranks players by total *Territory* area (worldwide or within the current map view).
+The leaderboard ranks players by total *Territory* area, worldwide or within the current map view.
 
 ## INTVL
 
-[intvl.com.au](https://www.intvl.com.au/) is a very similar game which seems awesome. The target group seems to be runners. It could be interesting to reason about how to make it more engaging for kids — more gamified, making it possible to get a good score without covering large distances in less populated areas.
+[intvl.com.au](https://www.intvl.com.au/) is a very similar game. Its target group seems to be runners. Encircled's angle is kids: a player in a less populated area should be able to get a good score without covering large distances.
